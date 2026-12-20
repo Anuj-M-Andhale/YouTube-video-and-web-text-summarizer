@@ -45,3 +45,4 @@ langchain-huggingface[full]
 langchain-astradb
 sentence-transformers
 gradio
+langchain_google_genai
